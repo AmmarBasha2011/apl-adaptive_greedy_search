@@ -1,0 +1,20 @@
+{
+  "name": "adaptive_greedy_search",
+  "package": "adaptive-greedy-search",
+  "version": "1.0.0",
+  "title": "مكتبة adaptive_greedy_search للغة APL",
+  "description": "مكتبة ags للغة APL. كلمات عربية للغة APL تلف حزمة ags.",
+  "entry": "adaptive_greedy_search_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adaptive-greedy-search"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adaptive_greedy_search"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adaptive_greedy_search"
+}
